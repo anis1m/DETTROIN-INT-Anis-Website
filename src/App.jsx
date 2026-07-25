@@ -16,6 +16,7 @@ import ParentTestimonials from "./Components/ParentTestimonials";
 import AdmissionCTA from "./Components/AdmissionCTA";
 import FAQ from "./Components/FAQ";
 import Footer from "./Components/Footer";
+import AdmissionEnquiry from "./Components/AdmissionEnquiry";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -24,6 +25,7 @@ function App() {
     <>
       <Header />
       <HeroSection />
+      <AdmissionEnquiry />
       <TrustIndicators />
       <AboutSchool />
       <WhyChooseExcellence />
