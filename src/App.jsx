@@ -6,6 +6,8 @@ import "./App.css";
 import Header from "./Components/Header";
 import HeroSection from "./Components/HeroSection";
 import TrustIndicators from "./Components/TrustIndicators";
+import AboutSchool from "./Components/AboutSchool";
+import WhyChooseExcellence from "./Components/WhyChooseExcellence";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -15,6 +17,8 @@ function App() {
       <Header />
       <HeroSection />
       <TrustIndicators />
+      <AboutSchool />
+      <WhyChooseExcellence />
     </>
   );
 }
