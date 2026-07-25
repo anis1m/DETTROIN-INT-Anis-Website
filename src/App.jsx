@@ -10,6 +10,8 @@ import AboutSchool from "./Components/AboutSchool";
 import WhyChooseExcellence from "./Components/WhyChooseExcellence";
 import AcademicPrograms from "./Components/AcademicPrograms";
 import CampusFacilities from "./Components/CampusFacilities";
+import StudentLife from "./Components/StudentLife";
+import AchievementsNumbers from "./Components/AchievementsNumbers";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -23,6 +25,8 @@ function App() {
       <WhyChooseExcellence />
       <AcademicPrograms />
       <CampusFacilities />
+      <StudentLife />
+      <AchievementsNumbers />
     </>
   );
 }
