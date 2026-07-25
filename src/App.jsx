@@ -15,6 +15,7 @@ import AchievementsNumbers from "./Components/AchievementsNumbers";
 import ParentTestimonials from "./Components/ParentTestimonials";
 import AdmissionCTA from "./Components/AdmissionCTA";
 import FAQ from "./Components/FAQ";
+import Footer from "./Components/Footer";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -33,6 +34,7 @@ function App() {
       <ParentTestimonials />
       <AdmissionCTA />
       <FAQ />
+      <Footer />
     </>
   );
 }
