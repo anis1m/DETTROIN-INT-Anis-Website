@@ -8,6 +8,7 @@ import HeroSection from "./Components/HeroSection";
 import TrustIndicators from "./Components/TrustIndicators";
 import AboutSchool from "./Components/AboutSchool";
 import WhyChooseExcellence from "./Components/WhyChooseExcellence";
+import AcademicPrograms from "./Components/AcademicPrograms";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -19,6 +20,7 @@ function App() {
       <TrustIndicators />
       <AboutSchool />
       <WhyChooseExcellence />
+      <AcademicPrograms />
     </>
   );
 }
