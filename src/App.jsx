@@ -12,6 +12,8 @@ import AcademicPrograms from "./Components/AcademicPrograms";
 import CampusFacilities from "./Components/CampusFacilities";
 import StudentLife from "./Components/StudentLife";
 import AchievementsNumbers from "./Components/AchievementsNumbers";
+import ParentTestimonials from "./Components/ParentTestimonials";
+import AdmissionCTA from "./Components/AdmissionCTA";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -27,6 +29,8 @@ function App() {
       <CampusFacilities />
       <StudentLife />
       <AchievementsNumbers />
+      <ParentTestimonials />
+      <AdmissionCTA />
     </>
   );
 }
