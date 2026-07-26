@@ -14,7 +14,7 @@ const activities = [
     title: "Sports & Fitness",
     description:
       "Encouraging teamwork, discipline and healthy competition through sports and physical activities.",
-    image: "/images/student-life/sports.jpg",
+    image: `${import.meta.env.BASE_URL}images/student-life/sports.jpg`,
     icon: Trophy,
     href: "/student-life/sports",
   },
@@ -22,7 +22,7 @@ const activities = [
     title: "Art & Creativity",
     description:
       "Giving students opportunities to express ideas, imagination and creativity through visual arts.",
-    image: "/images/student-life/art.jpg",
+    image: `${import.meta.env.BASE_URL}images/student-life/art.jpg`,
     icon: Palette,
     href: "/student-life/art",
   },
@@ -30,7 +30,7 @@ const activities = [
     title: "Music & Dance",
     description:
       "Building confidence and creative expression through music, rhythm, dance and performances.",
-    image: "/images/student-life/music-dance.jpg",
+    image: `${import.meta.env.BASE_URL}images/student-life/music-dance.jpg`,
     icon: Music,
     href: "/student-life/music-dance",
   },
@@ -38,7 +38,7 @@ const activities = [
     title: "Clubs & Activities",
     description:
       "Engaging activities that help students discover interests, collaborate and develop new skills.",
-    image: "/images/student-life/activities.jpg",
+    image: `${import.meta.env.BASE_URL}images/student-life/activities.jpg`,
     icon: Users,
     href: "/student-life/activities",
   },
@@ -46,7 +46,7 @@ const activities = [
     title: "Events & Celebrations",
     description:
       "Creating memorable experiences through school events, celebrations, competitions and performances.",
-    image: "/images/student-life/events.jpg",
+    image: `${import.meta.env.BASE_URL}images/student-life/events.jpg`,
     icon: PartyPopper,
     href: "/student-life/events",
   },
@@ -54,7 +54,7 @@ const activities = [
     title: "Educational Trips",
     description:
       "Extending learning beyond the classroom through meaningful visits, excursions and real-world experiences.",
-    image: "/images/student-life/trips.jpg",
+    image: `${import.meta.env.BASE_URL}images/student-life/trips.jpg`,
     icon: MapPinned,
     href: "/student-life/trips",
   },
@@ -103,7 +103,9 @@ export default function StudentLife() {
 
           <div className="relative min-h-[350px] overflow-hidden lg:min-h-[480px]">
             <img
-              src="/images/student-life/student-life-main.jpg"
+              src={`${
+                import.meta.env.BASE_URL
+              }images/student-life/student-life-main.jpg`}
               alt="Student life at Excellence International School"
               className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 hover:scale-105"
             />

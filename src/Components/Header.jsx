@@ -67,7 +67,7 @@ export default function Header() {
           {/* Logo */}
           <a href="/" className="flex shrink-0 items-center">
             <img
-              src="/images/logo.jpg"
+              src={`${import.meta.env.BASE_URL}images/logo.jpg`}
               alt="Excellence International School"
               className="h-14 w-auto object-contain"
             />

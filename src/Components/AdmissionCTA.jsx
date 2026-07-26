@@ -13,7 +13,7 @@ export default function AdmissionCTA() {
         <div className="relative overflow-hidden rounded-[30px] bg-[#123D6A]">
           {/* Background Image */}
           <img
-            src="/images/admission-cta.jpg"
+            src={`${import.meta.env.BASE_URL}images/admission-cta.jpg`}
             alt="Excellence International School"
             className="absolute inset-0 h-full w-full object-cover"
           />

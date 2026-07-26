@@ -29,7 +29,7 @@ export default function AboutSchool() {
             {/* Main Image */}
             <div className="relative overflow-hidden rounded-[28px]">
               <img
-                src="/images/about-school.jpg"
+                src={`${import.meta.env.BASE_URL}images/about-school.jpg`}
                 alt="Excellence International School campus"
                 className="h-[420px] w-full object-cover sm:h-[500px]"
               />
@@ -41,7 +41,7 @@ export default function AboutSchool() {
             {/* Secondary Image */}
             <div className="absolute -bottom-8 -right-2 hidden w-[230px] overflow-hidden rounded-2xl border-[6px] border-white bg-white shadow-xl sm:block lg:-right-6">
               <img
-                src="/images/about-students.jpg"
+                src={`${import.meta.env.BASE_URL}images/about-students.jpg`}
                 alt="Students learning at Excellence International School"
                 className="h-[160px] w-full object-cover"
               />

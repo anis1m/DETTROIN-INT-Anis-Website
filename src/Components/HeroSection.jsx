@@ -13,7 +13,7 @@ export default function HeroSection() {
       {/* Background Image */}
       <div className="absolute inset-0">
         <img
-          src="/images/school-hero.jpg"
+          src={`${import.meta.env.BASE_URL}images/school-hero.jpg`}
           alt="Students at Excellence International School"
           className="h-full w-full object-cover"
         />

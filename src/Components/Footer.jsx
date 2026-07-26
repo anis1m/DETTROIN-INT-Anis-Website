@@ -27,7 +27,7 @@ export default function Footer() {
 
             <a href="/" className="inline-block">
               <img
-                src="/images/footer-logo.jpg"
+                src={`${import.meta.env.BASE_URL}images/footer-logo.jpg`}
                 alt="Excellence International School"
                 className="h-20 w-auto object-contain"
               />

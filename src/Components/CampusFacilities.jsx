@@ -13,7 +13,7 @@ const facilities = [
     title: "Smart Classrooms",
     description:
       "Interactive and engaging learning spaces designed to make everyday learning more effective.",
-    image: "/images/facilities/classroom.jpg",
+    image: `${import.meta.env.BASE_URL}images/facilities/classroom.jpg`,
     icon: Monitor,
     size: "large",
   },
@@ -21,7 +21,7 @@ const facilities = [
     title: "Science & Innovation",
     description:
       "Hands-on spaces that encourage curiosity, experimentation and practical learning.",
-    image: "/images/facilities/science-lab.jpg",
+    image: `${import.meta.env.BASE_URL}images/facilities/science-lab.jpg`,
     icon: FlaskConical,
     size: "normal",
   },
@@ -29,7 +29,7 @@ const facilities = [
     title: "Library",
     description:
       "A welcoming space that encourages reading, research and independent learning.",
-    image: "/images/facilities/library.jpg",
+    image: `${import.meta.env.BASE_URL}images/facilities/library.jpg`,
     icon: BookOpen,
     size: "normal",
   },
@@ -37,7 +37,7 @@ const facilities = [
     title: "Sports & Play",
     description:
       "Dedicated spaces for physical activity, teamwork and healthy development.",
-    image: "/images/facilities/sports.jpg",
+    image: `${import.meta.env.BASE_URL}images/facilities/sports.jpg`,
     icon: Trophy,
     size: "normal",
   },
@@ -45,7 +45,7 @@ const facilities = [
     title: "Safe Transportation",
     description:
       "Reliable school transportation focused on student comfort and safety.",
-    image: "/images/facilities/transport.jpg",
+    image: `${import.meta.env.BASE_URL}images/facilities/transport.jpg`,
     icon: Bus,
     size: "normal",
   },

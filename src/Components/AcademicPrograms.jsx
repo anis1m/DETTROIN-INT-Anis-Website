@@ -6,7 +6,7 @@ const programs = [
     subtitle: "Building Strong Beginnings",
     description:
       "A joyful and nurturing environment where young learners develop curiosity, communication, creativity and essential foundational skills.",
-    image: "/images/pre-primary.jpg",
+    image: `${import.meta.env.BASE_URL}images/pre-primary.jpg`,
     icon: Baby,
     age: "Early Years",
     href: "/pre-primary",
@@ -16,7 +16,7 @@ const programs = [
     subtitle: "Learning Through Discovery",
     description:
       "An engaging learning experience focused on strong academic foundations, independent thinking, creativity and confidence.",
-    image: "/images/primary-school.jpg",
+    image: `${import.meta.env.BASE_URL}images/primary-school.jpg`,
     icon: BookOpen,
     age: "Primary Years",
     href: "/primary-school",
@@ -26,7 +26,7 @@ const programs = [
     subtitle: "Preparing for the Future",
     description:
       "A progressive academic environment that encourages critical thinking, collaboration, problem-solving and personal responsibility.",
-    image: "/images/middle-school.jpg",
+    image: `${import.meta.env.BASE_URL}images/middle-school.jpg`,
     icon: GraduationCap,
     age: "Middle Years",
     href: "/middle-school",
@@ -36,7 +36,7 @@ const programs = [
     subtitle: "A Caring Home Beyond Home",
     description:
       "A safe, comfortable and caring space where children can learn, play, interact and grow under attentive supervision.",
-    image: "/images/daycare.jpg",
+    image: `${import.meta.env.BASE_URL}images/daycare.jpg`,
     icon: Heart,
     age: "Daycare",
     href: "/daycare",
